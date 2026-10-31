@@ -1,123 +1,101 @@
-# 👋 Hi, I'm Imran!
+# Hi, I'm Imran 👋
 
-### 🤖 Data Science & AI enthusiast | Hackathon builder | Aspiring MNC intern
+### Computer Science (Hons.) undergraduate at Universiti Teknologi MARA (UiTM)
+**Data Science | Machine Learning | AI Applications**
 
-I'm a Computer Science student based in **Johor Bahru, Malaysia**, passionate about building AI-powered solutions and turning data into actionable insights. From enterprise AI agents to real-time scam detection systems, I love tackling real-world problems under pressure — especially in hackathons.
+I build machine learning pipelines, AI agents and data dashboards that turn raw data into decisions. I've competed in five data and AI competitions, including the **ExxonMobil DataWorks Challenge 2026**, and won **1st place** at APC Dewan Belia Perak.
 
----
-
-## 🏆 Hackathon Projects
-
-### 🥇 [KAWAL App](https://github.com/maumau1x1/KAWAL-app) — **1st Place**
-*APC Dewan Belia Perak*
-
-A civic engagement platform designed to increase youth participation in state-level governance and community reporting.
-
-`TypeScript` `React` `CSS`
+📍 Johor Bahru, Malaysia &nbsp;|&nbsp; 🎓 CGPA 3.86 &nbsp;|&nbsp; 💼 Open to internships from **15 Mar 2027 to 18 Jun 2027**
 
 ---
 
-### 🏥 [SeHAT — Smart e-Health Automation & Triage](https://github.com/maumau1x1/SeHAT-Smart-e-Health-Automation-Triage)
-*Lovable x AWS Hackathon — Track 2: Clinician Copilot*
+## 🏆 Competitions and Hackathons
 
-An AI-powered multi-role health triage platform that connects patients, medical officers, and pharmacists in one seamless clinical workflow.
+### ⛽ ML-Assisted Reservoir History Matching and Production Forecasting
+*ExxonMobil DataWorks Challenge 2026*
 
-- 🤖 **AI consultation** via Google Gemini 2.5 Flash (OpenRouter) — dynamic symptom interviews with ESI triage scoring (levels 1–5) and real-time emergency detection
-- 🗺️ **Interactive clinic finder** with live queue management (Leaflet map)
-- 🌐 **Bilingual** — Bahasa Malaysia & English AI consultations
-- 🚀 Deployed on **Cloudflare Pages** with **Supabase** backend
+- Built a reproducible Python workflow that screened **100 simulated reservoir cases** against observed production history, with the best case matching oil and water history within **4.68%** normalised mismatch
+- Selected an **ExtraTrees** proxy model with a leak-free train, validation and test split, then used **differential evolution** for history matching and produced conditional 2008 to 2028 production forecasts
+- Delivered a four-page **Power BI** dashboard on forecasts, model comparison, reservoir uncertainty and operational risk
 
-`React 19` `TypeScript` `TanStack Router` `Vite` `Supabase` `Cloudflare Pages` `Gemini 2.5 Flash`
+`Python` `Scikit-learn` `NumPy` `SciPy` `Power BI`
 
----
+### 🥇 [KAWAL](https://github.com/maumau1x1/KAWAL-app): Community Safety Web App
+*1st Place, APC Dewan Belia Perak Hackathon*
 
-### 📊 [Risk & Retention Intelligence Agent](https://github.com/maumau1x1/Risk-And-Retention-Intelligence-Agent)
-*Microsoft Agents League Hack @ AI Skills Fest*
+A bilingual community safety platform with an interactive crime heatmap.
 
-An enterprise AI agent for **Microsoft 365 Copilot** serving Risk Analysts and Financial Controllers with governed, AI-driven portfolio insights.
+`React` `TypeScript` `Vite` `Tailwind CSS`
 
-- 🛠️ **7 MCP tools** — real-time portfolio KPIs (ChurnRate, NPLRatio, LossRecoveryRate), churn driver analysis, at-risk account prioritisation
-- 📊 **Microsoft Fabric IQ** semantic model integration via DAX queries
-- 🔐 **Governed write operations** secured by Microsoft Entra ID OAuth 2.1 (RS256 JWT)
-- 🎴 **Adaptive Card v1.6** widgets rendered natively in Copilot & Teams
-- 🐳 Fully containerised with **Docker**
+### 📊 [Risk and Retention Intelligence Agent](https://github.com/maumau1x1/Risk-And-Retention-Intelligence-Agent)
+*Microsoft Agents League Hack, AI Skills Fest*
 
-`Python` `FastMCP` `Microsoft Fabric IQ` `Microsoft Entra ID` `Docker` `Adaptive Cards`
+An enterprise AI agent for Microsoft 365 Copilot with **7 MCP tools** serving churn, retention and portfolio risk KPIs from Microsoft Fabric semantic models. Write actions are secured with Microsoft Entra ID OAuth 2.1.
 
----
+`Python` `FastMCP` `Microsoft Fabric` `Microsoft Entra ID` `Docker`
 
-### 🛡️ DJAGA — Multi-Agent AI Scam Detection System
+### 🏥 [SeHAT: Smart e-Health Automation and Triage](https://github.com/maumau1x1/SeHAT-Smart-e-Health-Automation-Triage)
+*Lovable x AWS Hackathon*
+
+An AI triage platform using **Gemini 2.5 Flash** for symptom interviews and ESI scoring, with separate portals for patients, medical officers and pharmacists plus a live clinic-finder map.
+
+`React` `TypeScript` `Supabase` `Cloudflare` `Gemini`
+
+### 🛡️ DJAGA: Multi-Agent AI Scam Detection System
 *Codex Community Hackathon Kuala Lumpur 2026*
 
-A real-time scam protection system targeting vulnerable communities — parents, grandparents, and anyone less tech-savvy — built on six specialized AI agents.
+A **six-agent** system that scans calls and detects cloned voices, deepfake images and scam messages in Malay, English, Chinese and Tamil. It returns explained Safe, Caution or Danger verdicts and maps scam activity across Malaysia.
 
-| Agent | Function |
-|---|---|
-| 📞 Call & Voice Note Scanner | Real-time scanning of incoming calls and audio messages |
-| 🎙️ Cloned Voice Detector | Identifies AI-generated voice impersonation |
-| 🖼️ Deepfake Image Detector | Flags manipulated images used in scam attempts |
-| 💬 Message Pattern Analyser | Detects suspicious language patterns in text |
-| 🚦 Verdict Engine | Issues clear Safe / Caution / Danger verdicts with explanations |
-| 🗺️ Live Heatmap | Real-time scam activity map across Malaysia |
-
-🌐 **Multilingual** — Bahasa Malaysia, English, Mandarin Chinese & Tamil
-
-`Python` `Multi-Agent AI` `NLP` `Computer Vision` `Deepfake Detection`
+`Multi-Agent AI` `NLP` `Computer Vision`
 
 ---
 
-## 📈 Data Analytics Projects
+## 📈 Data Science Projects
+
+### 🦺 SafeLens: Edge AI PPE Compliance Detection *(Final Year Project, in progress)*
+Training and comparing **YOLOv11n** and **YOLO26n** for on-device helmet and safety vest detection on construction sites, with GPS-tagged violation alerts and an admin dashboard.
+
+`YOLO` `TensorFlow Lite` `React Native` `Firebase`
 
 ### 💳 [Credit Card Fraud Detection](https://github.com/maumau1x1/Credit-Card-Fraud-Detection-Data-Analytics)
-End-to-end ML pipeline to classify fraudulent transactions with high precision and recall.
+An XGBoost pipeline with SMOTE-Tomek resampling that reached **89% fraud recall** and an estimated **$46,758** in potential loss savings, reported in Power BI.
 
-- 💰 Mitigated approximately **$46,758** in potential financial losses
-- 📊 Built an interactive **Power BI dashboard** with transaction-level scatter plots and risk distribution charts
+`Python` `XGBoost` `Pandas` `Power BI`
 
-`Python` `Scikit-learn` `XGBoost` `Pandas` `Power BI (DAX)`
+### 🏦 [Bank Retention Intelligence](https://github.com/maumau1x1/Bank-Retention-Intelligence-Data-Analytics)
+A modular churn prediction model that uses feature importance and geographic dashboards to flag high-risk customer segments for targeted retention.
 
----
-
-### 🏦 [Bank Retention Intelligence — Customer Churn Analysis](https://github.com/maumau1x1/Bank-Retention-Intelligence-Data-Analytics)
-Modular churn analytics tool to identify high-risk customer segments and drive retention.
-
-- 🗺️ Geographic dashboards tracking churn rates by region for localised interventions
-- 📌 Feature importance analysis to pinpoint top drivers of customer attrition
-
-`Python` `Scikit-learn` `Pandas` `Tableau` `Kaggle`
+`Python` `XGBoost` `Pandas` `Power BI`
 
 ---
 
 ## 🛠️ Technical Skills
 
-| Category | Tools & Technologies |
-|---|---|
-| **Languages** | Python, TypeScript, JavaScript, SQL, Java, C++, PHP, HTML, CSS |
-| **Frameworks & Libraries** | React 19, TanStack Router, Vite, Pandas, NumPy, Scikit-learn, XGBoost, Leaflet |
-| **AI & ML** | Multi-Agent AI Systems, NLP, Machine Learning Pipelines, Gemini 2.5 Flash, Deepfake & Voice Detection, FastMCP |
-| **Data & Visualization** | Power BI (DAX), Tableau, Microsoft Fabric IQ, Geographic Dashboards, Adaptive Cards |
-| **Cloud & DevOps** | Supabase, Cloudflare Pages, Docker, Microsoft Azure (Entra ID), Git / GitHub |
+| Category | Tools and Technologies |
+| :--- | :--- |
+| **Languages** | Python, SQL, TypeScript, JavaScript, Java, C++, PHP, HTML, CSS |
+| **Machine Learning and AI** | Scikit-learn, XGBoost, PyTorch, Keras, TensorFlow Lite, YOLO, SMOTE-Tomek, Gemini, Multi-Agent Systems, MCP |
+| **Data and Analytics** | Pandas, NumPy, SciPy, Matplotlib, Jupyter, Power BI (DAX), Microsoft Fabric, Excel |
+| **Development and Cloud** | React, Vite, Tailwind CSS, React Native, Supabase, Firebase, Cloudflare, Docker, Microsoft Entra ID, Git |
 
 ---
 
-## 📚 Certifications
+## 📜 Certifications
 
-- ✅ **Google Data Analytics Professional Certificate** — Google
-- ⏳ **IBM AI Engineering Professional Certificate** *(In Progress)* — IBM
+- ✅ **IBM AI Engineering Professional Certificate**, IBM
+- ✅ **Google Data Analytics Professional Certificate**, Google
 
 ---
 
 ## 💼 Experience
 
-**IT Management Intern** · KPJ Johor Specialist Hospital *(Sep 2024 – Mar 2025)*
-- Developed a **Hospital Computer Mapping Website** — centralized inventory system to track and map all IT assets hospital-wide
-- Resolved hardware/software issues across departments; configured LAN network connectivity
-- Produced corporate-level video content for internal hospital communications
+**IT Management Intern**, KPJ Johor Specialist Hospital *(Sep 2024 to Mar 2025)*
+- Designed and launched a **Hospital Computer Mapping Website**, a centralised inventory system that tracks and maps all IT assets
+- Resolved hardware, software and network issues across hospital departments
 
 ---
 
-## 📫 Let's connect
+## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-imran--aufa-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imran-aufa-8a8828326/)
-[![GitHub](https://img.shields.io/badge/GitHub-maumau1x1-181717?style=flat&logo=github&logoColor=white)](https://github.com/maumau1x1)
-[![Email](https://img.shields.io/badge/Email-imranaufa2004%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:imranaufa2004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Imran_Aufa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imran-aufa-8a8828326/)
+[![Email](https://img.shields.io/badge/Email-imranaufa2004%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imranaufa2004@gmail.com)
