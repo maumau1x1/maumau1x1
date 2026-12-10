@@ -3,13 +3,22 @@
 ### Computer Science (Hons.) undergraduate at Universiti Teknologi MARA (UiTM)
 **Data Science | Machine Learning | AI Applications**
 
-I build machine learning pipelines, AI agents and data dashboards that turn raw data into decisions. I've competed in five data and AI competitions, including the **ExxonMobil DataWorks Challenge 2026**, and won **1st place** at APC Dewan Belia Perak.
+I build machine learning pipelines, AI agents and data dashboards that turn raw data into decisions. I've competed in six data and AI competitions, including **MDIT Datathon 2026** and the **ExxonMobil DataWorks Challenge 2026**, and won **1st place** at APC Dewan Belia Perak.
 
 📍 Johor Bahru, Malaysia &nbsp;|&nbsp; 🎓 CGPA 3.86 &nbsp;|&nbsp; 💼 Open to internships from **15 Mar 2027 to 18 Jun 2027**
 
 ---
 
 ## 🏆 Competitions and Hackathons
+
+### 🏫 [LARAS](https://github.com/maumau1x1/LARAS-Laman-Analisis-Rekod-Agregat-Sekolah): School Staffing Insights and Planning
+*Malaysia Data Innovation Talent (MDIT) Datathon 2026* · [Live app](https://laras.onrender.com) · [Video](https://www.youtube.com/watch?v=lMTpbUAw0ec)
+
+- Built a Flask web dashboard on official KPM open data (data.gov.my) covering pupil–teacher ratios across **144 reporting areas** for primary and secondary schools
+- Forecast 2026 pupil and teacher counts by selecting between carry-forward, repeat-growth and **pooled ridge regression** models using backtested **MAE**
+- Built teacher allocation scenarios that compare two sharing rules, with a stress test for changes in pupil numbers
+
+`Python` `Flask` `Ridge Regression` `Render`
 
 ### ⛽ ML-Assisted Reservoir History Matching and Production Forecasting
 *ExxonMobil DataWorks Challenge 2026*
@@ -42,7 +51,7 @@ An AI triage platform using **Gemini 2.5 Flash** for symptom interviews and ESI 
 `React` `TypeScript` `Supabase` `Cloudflare` `Gemini`
 
 ### 🛡️ DJAGA: Multi-Agent AI Scam Detection System
-*Codex Community Hackathon Kuala Lumpur 2026*
+*Top 10, Codex Community Hackathon Kuala Lumpur 2026*
 
 A **six-agent** system that scans calls and detects cloned voices, deepfake images and scam messages in Malay, English, Chinese and Tamil. It returns explained Safe, Caution or Danger verdicts and maps scam activity across Malaysia.
 
