@@ -3,9 +3,9 @@
 ### Computer Science (Hons.) undergraduate at Universiti Teknologi MARA (UiTM)
 **Data Science | Machine Learning | AI Applications**
 
-I build machine learning pipelines, AI agents and data dashboards that turn raw data into decisions. I've competed in six data and AI competitions, including **MDIT Datathon 2026** and the **ExxonMobil DataWorks Challenge 2026**, and won **1st place** at APC Dewan Belia Perak.
+I build machine learning pipelines, AI agents and data dashboards that turn raw data into decisions. I've competed in eight data and AI competitions, including **MDIT Datathon 2026** and the **ExxonMobil DataWorks Challenge 2026**, won **1st place** at APC Dewan Belia Perak, and placed **runner-up** at DevFest KL 2026.
 
-📍 Johor Bahru, Malaysia &nbsp;|&nbsp; 🎓 CGPA 3.86 &nbsp;|&nbsp; 💼 Open to internships from **15 Mar 2027 to 18 Jun 2027**
+📍 Johor Bahru, Malaysia &nbsp;|&nbsp; 🎓 CGPA 3.86 &nbsp;|&nbsp; 💼 Open to internships from **15 Mar 2027**, for up to 6 months
 
 ---
 
@@ -56,6 +56,16 @@ An AI triage platform using **Gemini 2.5 Flash** for symptom interviews and ESI 
 A **six-agent** system that scans calls and detects cloned voices, deepfake images and scam messages in Malay, English, Chinese and Tamil. It returns explained Safe, Caution or Danger verdicts and maps scam activity across Malaysia.
 
 `Multi-Agent AI` `NLP` `Computer Vision`
+
+### 📄 PaperWise: Official Letter Explainer
+*GDG George Town Road-To-DevFest Buildathon 2026 (solo build)*
+
+A web app that explains official letters in plain language, so people can understand what a letter asks of them. Built with Claude Code and deployed on Vercel.
+
+`AI` `Claude Code` `Vercel`
+
+### 🥈 Deriv Vibing Lounge Mini Competition
+*Runner-up, DevFest Kuala Lumpur 2026 (GDG Kuala Lumpur)*
 
 ---
 
